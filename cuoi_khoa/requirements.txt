@@ -1,0 +1,8 @@
+pandas==2.1.4
+xlsxwriter==3.2.9
+python-dateutil==2.8.2
+
+# Optional - for future enhancements
+# notion-client==2.2.1
+# gspread==6.0.0
+# google-auth==2.27.0
